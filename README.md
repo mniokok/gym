@@ -40,6 +40,7 @@ gym/
 - [Persones](docs/disseny/02-personas.md)
 - [Mapa de navegació](docs/disseny/03-mapa-navegacio.md)
 - [Esbossos de la setmana 09](docs/disseny/esbossos/README.md)
+- [Revisió creuada](docs/disseny/04-revisio-creuada.md)
 
 ## Enllaços
 
