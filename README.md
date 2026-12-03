@@ -1,0 +1,47 @@
+# GymFlow
+
+Plataforma digital del Club Esportiu Turó per gestionar socis, quotes, classes i reserves des de Recepció i des del mòbil del soci.
+
+## Estat del projecte
+
+Projecte del mòdul **M0488 · Desenvolupament d'interfícies · 2n DAM · Curs 2026-2027**.
+
+- [x] **Setmana 09** — Planificació, usabilitat, accessibilitat, briefing, personas, mapa de navegació i esbossos.
+- [ ] **Setmana 10** — Wireframes, guia d'estil i design tokens.
+- [ ] **Setmana 11** — Mockups, prototip navegable i prova d'usabilitat.
+- [ ] **Setmanes 12-20** — Front-end i components (Angular, TypeScript i Tailwind CSS).
+- [ ] **Setmanes 21-23** — Informes, ajuda contextual i documentació.
+- [ ] **Setmanes 24-27** — Proves, rendiment i seguretat.
+- [ ] **Setmanes 29-30** — Aplicació d'escriptori i distribució.
+- [ ] **Setmanes 31-35** — Interfícies naturals: veu, càmera i realitat augmentada.
+
+## Les dues interfícies
+
+| Interfície | Dispositiu | Usuari principal | Objectiu |
+| --- | --- | --- | --- |
+| **GymFlow Recepció** | Escriptori | Personal del club | Gestionar socis, quotes, classes, ocupació i accessos amb eficiència. |
+| **GymFlow Soci** | Web responsive / mòbil | Socis del club | Reservar classes, consultar la rutina i seguir el progrés en pocs passos. |
+
+## Estructura del repositori
+
+```text
+gym/
+├── docs/
+│   └── disseny/              # briefing, personas, mapa de navegació, esbossos i tokens
+├── tests/                    # tests de validació del disseny (a partir de la setmana 10)
+├── package.json
+└── README.md
+```
+
+## Documentació de disseny
+
+- [Anàlisi d'una app real i entrevista](docs/disseny/00-analisi.md)
+- [Briefing de GymFlow](docs/disseny/01-briefing.md)
+- [Persones](docs/disseny/02-personas.md)
+- [Mapa de navegació](docs/disseny/03-mapa-navegacio.md)
+- [Esbossos de la setmana 09](docs/disseny/esbossos/README.md)
+
+## Enllaços
+
+- Repositori: <https://github.com/karatepau/gym>
+- Prototip de Figma: **pendent** (es publicarà a la setmana 10)

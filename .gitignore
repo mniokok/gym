@@ -1,0 +1,23 @@
+# Dependències
+node_modules/
+
+# Compilats
+dist/
+build/
+out/
+*.class
+
+# Entorns i editors
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# Logs i temporals
+*.log
+npm-debug.log*
+coverage/
+.tmp/

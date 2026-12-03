@@ -1,0 +1,17 @@
+{
+  "name": "gymflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Plataforma digital del Club Esportiu Turó: recepció d'escriptori i app mòbil per als socis.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/karatepau/gym.git"
+  },
+  "keywords": [
+    "gymflow",
+    "dam",
+    "disseny-interficies",
+    "angular"
+  ],
+  "license": "UNLICENSED"
+}
