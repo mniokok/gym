@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-label="Estats dels components de GymFlow">
+<defs><style>text{font-family:Inter, Roboto, system-ui, sans-serif;}</style></defs>
+<rect x="0" y="0" width="960" height="560" rx="0" fill="#FAFAF7" stroke="none" stroke-width="1" opacity="1"/>
+<text x="24" y="42" font-family="Inter, Roboto, system-ui, sans-serif" font-size="28" font-weight="700" fill="#1C1B1F" text-anchor="start">Estats dels components</text>
+<text x="24" y="68" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5C5C5A" text-anchor="start">Botons, snackbar i targeta de classe segons la guia d'estil · setmana 11</text>
+<text x="24" y="116" font-family="Inter, Roboto, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1C1B1F" text-anchor="start">Botó primari «Reserva»</text>
+<text x="24" y="144" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5C5C5A" text-anchor="start">Normal</text>
+<rect x="24" y="156" width="108" height="48" rx="10" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="1"/>
+<text x="78" y="186" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Reserva</text>
+<text x="164" y="144" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5C5C5A" text-anchor="start">Hover</text>
+<rect x="164" y="156" width="108" height="48" rx="10" fill="#145743" stroke="none" stroke-width="1" opacity="1"/>
+<text x="218" y="186" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Reserva</text>
+<text x="304" y="144" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5C5C5A" text-anchor="start">Focus</text>
+<rect x="304" y="156" width="108" height="48" rx="10" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="301" y="153" width="114" height="54" rx="12" fill="none" stroke="#1565C0" stroke-width="3" opacity="1"/>
+<text x="358" y="186" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Reserva</text>
+<text x="444" y="144" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5C5C5A" text-anchor="start">Premut</text>
+<rect x="444" y="156" width="108" height="48" rx="10" fill="#084E36" stroke="none" stroke-width="1" opacity="1"/>
+<text x="498" y="186" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Reserva</text>
+<text x="584" y="144" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5C5C5A" text-anchor="start">Desactivat</text>
+<rect x="584" y="156" width="108" height="48" rx="10" fill="#D6D9D4" stroke="none" stroke-width="1" opacity="1"/>
+<text x="638" y="186" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="700" fill="#777A76" text-anchor="middle">Classe plena</text>
+<text x="24" y="236" font-family="Inter, Roboto, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1C1B1F" text-anchor="start">Botó secundari «Anul·la» i acció de llista d'espera</text>
+<text x="24" y="262" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5C5C5A" text-anchor="start">Secundari (normal)</text>
+<rect x="24" y="274" width="120" height="44" rx="10" fill="#FFFFFF" stroke="#74777F" stroke-width="1" opacity="1"/>
+<text x="84" y="302" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="700" fill="#1C1B1F" text-anchor="middle">Anul·la</text>
+<text x="164" y="262" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5C5C5A" text-anchor="start">Llista d'espera</text>
+<rect x="164" y="274" width="148" height="44" rx="10" fill="#FFFFFF" stroke="#B3261E" stroke-width="1.5" opacity="1"/>
+<text x="238" y="302" font-family="Inter, Roboto, system-ui, sans-serif" font-size="11" font-weight="700" fill="#B3261E" text-anchor="middle">Apunta'm a l'espera</text>
+<text x="24" y="352" font-family="Inter, Roboto, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1C1B1F" text-anchor="start">Snackbar de confirmació</text>
+<rect x="24" y="366" width="432" height="56" rx="10" fill="#1C1B1F" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="46" cy="394" r="10" fill="#7BD3B0" opacity="0.15"/><path d="M41 394 l3 3 7-7" fill="none" stroke="#7BD3B0" stroke-width="1.8"/>
+<text x="64" y="396" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="600" fill="#F2F4F0" text-anchor="start">Reserva feta: Ioga, dimarts 18:00.</text>
+<text x="64" y="414" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="400" fill="#CFE7DC" text-anchor="start">Pots anul·lar-la des d'aquesta pantalla.</text>
+<text x="480" y="352" font-family="Inter, Roboto, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1C1B1F" text-anchor="start">Targeta de classe plena</text>
+<rect x="480" y="366" width="456" height="56" rx="10" fill="#FDECEA" stroke="#B3261E" stroke-width="1.5" opacity="1"/>
+<path d="M504 383 L513 399 H495 Z" fill="#B3261E" opacity="0.15" stroke="#B3261E" stroke-width="1.2"/><line x1="504" y1="389" x2="504" y2="393" stroke="#B3261E" stroke-width="1.6"/><circle cx="504" cy="396" r="0.8" fill="#B3261E"/>
+<text x="522" y="396" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="700" fill="#B3261E" text-anchor="start">Classe plena · llista d'espera</text>
+<text x="522" y="414" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="400" fill="#5C5C5A" text-anchor="start">Icona + text + acció: el color no és l'únic indicador.</text>
+<text x="24" y="464" font-family="Inter, Roboto, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1C1B1F" text-anchor="start">Focus visible</text>
+<rect x="24" y="478" width="108" height="44" rx="10" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="21" y="475" width="114" height="50" rx="12" fill="none" stroke="#1565C0" stroke-width="3" opacity="1"/>
+<text x="78" y="506" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Reserva</text>
+<path d="M164 498 L158 504 L164 510" fill="none" stroke="#1565C0" stroke-width="1.8"/>
+<text x="180" y="506" font-family="Inter, Roboto, system-ui, sans-serif" font-size="12" font-weight="500" fill="#1565C0" text-anchor="start">Contorn de 3 px · WCAG 2.4.7</text>
+<text x="480" y="464" font-family="Inter, Roboto, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1C1B1F" text-anchor="start">Objectius tàctils</text>
+<rect x="480" y="478" width="48" height="48" rx="10" fill="#E7F3EE" stroke="#0B6E4F" stroke-width="1" opacity="1"/>
+<path d="M504 493 a9 9 0 1 1-7 4" fill="none" stroke="#0B6E4F" stroke-width="2"/>
+<text x="544" y="506" font-family="Inter, Roboto, system-ui, sans-serif" font-size="12" font-weight="500" fill="#5C5C5A" text-anchor="start">48 × 48 px recomanats (mínim 24 × 24)</text>
+</svg>
