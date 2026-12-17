@@ -1,0 +1,45 @@
+<main class="mx-auto flex min-h-screen w-full max-w-md flex-col bg-surface px-4 pb-8">
+  <header class="flex items-center justify-between py-4">
+    <div class="flex items-center gap-2">
+      <span
+        class="grid h-8 w-8 place-items-center rounded-full bg-primary text-sm font-bold text-on-primary"
+        >G</span
+      >
+      <h1 class="text-2xl font-bold text-primary">GymFlow</h1>
+    </div>
+    <span class="grid h-8 w-8 place-items-center rounded-full border border-outline text-sm">?</span>
+  </header>
+
+  <section class="mt-4">
+    <p class="text-sm text-outline">Dijous, 12 de novembre</p>
+    <h2 class="mt-1 text-3xl font-bold text-on-surface">Hola, Jordi!</h2>
+    <p class="mt-2 text-base">La teva propera classe:</p>
+  </section>
+
+  <section class="mt-6 rounded-2xl border border-outline bg-surface p-4" aria-label="Propera classe">
+    <p class="text-xs font-bold tracking-wide text-outline uppercase">Dimarts 19:00 · Sala 2</p>
+    <h3 class="mt-1 text-2xl font-bold text-on-surface">Spinning</h3>
+    <p class="mt-2 text-sm">Amb la Mireia · 45 min · 3 places lliures</p>
+    <div class="mt-4 flex flex-wrap gap-4">
+      <app-boto>Reserva</app-boto>
+      <app-boto variant="secondary">Veure calendari</app-boto>
+    </div>
+  </section>
+
+  <section class="mt-6 rounded-2xl border border-outline p-4" aria-label="Estats del botó">
+    <h3 class="text-lg font-bold text-on-surface">Un botó, tres estats</h3>
+    <p class="mt-1 text-sm text-outline">
+      El component <code class="text-primary">&lt;app-boto&gt;</code> es reutilitza; el color no
+      s'escriu a cada pantalla.
+    </p>
+    <div class="mt-4 flex flex-wrap gap-4">
+      <app-boto>Reserva</app-boto>
+      <app-boto variant="secondary">Veure calendari</app-boto>
+      <app-boto [disabled]="true">Classe plena</app-boto>
+    </div>
+  </section>
+
+  <p class="mt-auto pt-8 text-xs text-outline">
+    GymFlow · Bloc 2 · Setmana 12 · Colors WCAG 2.2 AA
+  </p>
+</main>

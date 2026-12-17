@@ -9,7 +9,8 @@ Projecte del mòdul **M0488 · Desenvolupament d'interfícies · 2n DAM · Curs 
 - [x] **Setmana 09** — Planificació, usabilitat, accessibilitat, briefing, personas, mapa de navegació i esbossos.
 - [x] **Setmana 10** — Wireframes, guia d'estil i design tokens.
 - [x] **Setmana 11** — Mockups, prototip navegable i prova d'usabilitat.
-- [ ] **Setmanes 12-20** — Front-end i components (Angular, TypeScript i Tailwind CSS).
+- [x] **Setmana 12** — Projecte Angular, Tailwind, tokens i component botó.
+- [ ] **Setmanes 13-20** — Més components, rutes i front-end (Angular, TypeScript i Tailwind CSS).
 - [ ] **Setmanes 21-23** — Informes, ajuda contextual i documentació.
 - [ ] **Setmanes 24-27** — Proves, rendiment i seguretat.
 - [ ] **Setmanes 29-30** — Aplicació d'escriptori i distribució.
@@ -26,9 +27,14 @@ Projecte del mòdul **M0488 · Desenvolupament d'interfícies · 2n DAM · Curs 
 
 ```text
 gym/
+├── app/                      # projecte Angular 22 (setmana 12)
+│   └── src/
+│       ├── tokens.css        # generat des de docs/disseny/tokens.json
+│       └── app/              # pàgina d'Inici i component botó
 ├── docs/
-│   └── disseny/              # briefing, personas, mapa de navegació, esbossos i tokens
-├── tests/                    # tests de validació del disseny (a partir de la setmana 10)
+│   └── disseny/              # briefing, personas, wireframes, mockups, prototip i tokens
+├── scripts/                  # generate-tokens.js
+├── tests/                    # tests de contrast i validesa dels tokens (Jest)
 ├── package.json
 └── README.md
 ```
@@ -47,12 +53,23 @@ gym/
 - [Mockups d'Inici i Calendari](docs/disseny/mockups/README.md) (setmana 11)
 - [Prototip navegable «Reservar una classe»](docs/disseny/prototip/README.md) · [Obre el pas 1](docs/disseny/prototip/index.html) (setmana 11)
 - [Prova d'usabilitat i SUS](docs/disseny/04-prova.md) (setmana 11)
+- [Implementació Angular i Tailwind](docs/disseny/06-implementacio.md) (setmana 12)
+- [README del projecte Angular](app/README.md) (setmana 12)
 
 ## Comprovacions
 
 ```bash
-npm install       # a l'arrel del repositori
-npm test          # contrast WCAG 2.2 AA i validesa dels tokens
+# Arrel: documentació, tokens i test de contrast
+npm install
+npm run tokens    # regenera app/src/tokens.css des de docs/disseny/tokens.json
+npm test          # contrast WCAG 2.2 AA i validesa dels tokens (16 tests)
+
+# app/: projecte Angular
+cd app
+npm install
+npm start         # http://localhost:4200
+npm test -- --watch=false
+npm run build
 ```
 
 ## Enllaços

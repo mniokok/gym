@@ -1,0 +1,16 @@
+/* Generat per scripts/generate-tokens.js. NO EDITAR A MÀ. */
+/* Font: docs/disseny/tokens.json · setmana 10. */
+
+@theme {
+  --color-primary: #0B6E4F;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #FF7A3D;
+  --color-on-secondary: #1C1B1F;
+  --color-surface: #FAFAF7;
+  --color-on-surface: #1C1B1F;
+  --color-outline: #74777F;
+  --color-error: #B3261E;
+  --color-on-error: #FFFFFF;
+  --color-success: #0B6E4F;
+  --color-info: #1565C0;
+}
