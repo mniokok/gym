@@ -1,0 +1,124 @@
+digraph GymFlow {
+  graph [
+    rankdir=LR,
+    bgcolor="#FAFAF7",
+    fontname="DejaVu Sans",
+    fontsize=15,
+    pad=0.5,
+    nodesep=0.28,
+    ranksep=0.65,
+    compound=true,
+    labelloc=t,
+    label=<<B>GYMFLOW · MAPA DE NAVEGACIÓ</B><BR/><FONT POINT-SIZE="11" COLOR="#555555">Setmana 09 · Recepció (escriptori) i Soci (mòbil) · 12 de novembre de 2026</FONT>>
+  ];
+
+  node [
+    shape=box,
+    style="rounded,filled",
+    fontname="DejaVu Sans",
+    fontsize=10,
+    color="#4A4A4A",
+    fillcolor="#FFFFFF",
+    penwidth=1.2,
+    margin="0.14,0.08"
+  ];
+
+  edge [
+    color="#6B6B6B",
+    arrowsize=0.7,
+    fontname="DejaVu Sans",
+    fontsize=8,
+    fontcolor="#555555"
+  ];
+
+  subgraph cluster_recepcio {
+    label=<<B>GYMFLOW RECEPCIÓ · ESCRIPTORI 1440 px</B>>;
+    fontsize=13;
+    fontcolor="#1C1B1F";
+    color="#C9C4B6";
+    style="rounded";
+    penwidth=1.4;
+
+    R_login [label="Inici de sessió\n(usuari, contrasenya i rol)"];
+    R_dash  [label="★ Tauler\nresum del dia", fillcolor="#FFF1C9"];
+
+    R_socis  [label="Socis\nllista i cerca"];
+    R_fitxa  [label="Fitxa de soci\nquotes, reserves i accés"];
+    R_alta   [label="Alta de soci\nformulari guiat"];
+    R_classes[label="Classes\ncalendari setmanal"];
+    R_detall [label="Detall de classe\nplaces, sala i monitor"];
+    R_acces  [label="Control d'accés\nentrades i incidències"];
+    R_config [label="Configuració\nsales, horaris i quotes"];
+
+    R_login -> R_dash;
+    R_dash -> R_socis;
+    R_dash -> R_classes;
+    R_dash -> R_acces;
+    R_dash -> R_config;
+
+    R_socis -> R_fitxa;
+    R_socis -> R_alta;
+    R_classes -> R_detall;
+  }
+
+  subgraph cluster_soci {
+    label=<<B>GYMFLOW SOCI · MÒBIL 360 px</B>>;
+    fontsize=13;
+    fontcolor="#1C1B1F";
+    color="#C9C4B6";
+    style="rounded";
+    penwidth=1.4;
+
+    S_login  [label="Inici de sessió\n(correu o telèfon)"];
+    S_inici  [label="★ Inici\npropera classe i accessos ràpids", fillcolor="#FFF1C9"];
+
+    S_reserves [label="Reserves\ncalendari i les meves reserves"];
+    S_cal      [label="Calendari\ndia, sala i disponibilitat"];
+    S_meves    [label="Les meves reserves\nproperes i historial"];
+    S_detall   [label="Detall de classe\nhorari, monitor i places"];
+    S_conf     [label="Confirmació\n«Vols reservar?»"];
+    S_feta     [label="Reserva feta\nestat persistent", fillcolor="#E5F3E7"];
+    S_anullar  [label="Anul·lar reserva\nconfirmació prèvia"];
+
+    S_rutina [label="La meva rutina\nexercicis del dia"];
+    S_progres[label="Progrés\nassistència i evolució"];
+    S_perfil [label="Perfil\ndades, preferències i ajuda"];
+
+    S_login -> S_inici;
+    S_inici -> S_reserves;
+    S_inici -> S_rutina;
+    S_inici -> S_progres;
+    S_inici -> S_perfil;
+
+    S_reserves -> S_cal;
+    S_reserves -> S_meves;
+    S_cal -> S_detall;
+    S_detall -> S_conf;
+    S_conf -> S_feta;
+    S_meves -> S_anullar;
+    S_anullar -> S_meves [style=dashed, label="torna"];
+  }
+
+  R_dash -> S_inici [style=dotted, color="#9A9A9A", label="dades compartides\n(API del club)", fontcolor="#6B6B6B", constraint=false];
+
+  llegenda [
+    shape=plaintext,
+    style="",
+    fontname="DejaVu Sans",
+    fontsize=9,
+    label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="8" CELLPADDING="0">
+      <TR>
+        <TD ALIGN="LEFT"><B>Llegenda</B></TD>
+        <TD ALIGN="LEFT">★ = tasca freqüent que ha de ser a 3-4 passos o menys</TD>
+        <TD ALIGN="LEFT">Línia contínua = navegació</TD>
+        <TD ALIGN="LEFT">Línia discontínua = retorn / desfer</TD>
+      </TR>
+      <TR>
+        <TD ALIGN="LEFT"></TD>
+        <TD ALIGN="LEFT">Barra inferior del soci: Inici · Reserves · Rutina · Progrés · Perfil</TD>
+        <TD ALIGN="LEFT">Menú lateral de Recepció: Inici · Socis · Classes · Accés · Configuració</TD>
+        <TD ALIGN="LEFT">Totes les pantalles tenen ajuda <B>?</B> i focus visible</TD>
+      </TR>
+    </TABLE>>
+  ];
+}
