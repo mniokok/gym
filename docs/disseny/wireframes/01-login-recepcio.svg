@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-label="Wireframe d'inici de sessió de Recepció">
+<rect width="1440" height="900" fill="#FFFFFF"/>
+<rect x="24" y="24" width="1392" height="64" rx="4" fill="#F2F2F2" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="40" y="40" width="32" height="32" rx="4" fill="#E8E8E8" stroke="#9E9E9E" stroke-width="1"/>
+<text x="84" y="62" font-family="Inter, Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#3F3F3F" text-anchor="start" opacity="1">GymFlow</text>
+<text x="84" y="80" font-family="Inter, Roboto, Arial, sans-serif" font-size="10" font-weight="400" fill="#8A8A8A" text-anchor="start" opacity="1">Recepció · Club Esportiu Turó</text>
+<circle cx="1360" cy="56" r="16" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="1360" y="61" font-family="Inter, Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#616161" text-anchor="middle" opacity="1">?</text>
+<rect x="456" y="176" width="528" height="552" rx="8" fill="#FAFAFA" stroke="#9E9E9E" stroke-width="1"/>
+<text x="496" y="232" font-family="Inter, Roboto, Arial, sans-serif" font-size="28" font-weight="700" fill="#3F3F3F" text-anchor="start" opacity="1">Inici de sessió</text>
+<text x="496" y="264" font-family="Inter, Roboto, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8A8A" text-anchor="start" opacity="1">Accés per al personal del club</text>
+<text x="496" y="320" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#3F3F3F" text-anchor="start" opacity="1">Correu electrònic</text>
+<rect x="496" y="332" width="448" height="48" rx="0" fill="#F2F2F2" stroke="#9E9E9E" stroke-width="1"/>
+<text x="496" y="408" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#3F3F3F" text-anchor="start" opacity="1">Contrasenya</text>
+<rect x="496" y="420" width="448" height="48" rx="0" fill="#F2F2F2" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="496" y="496" width="16" height="16" rx="0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="524" y="509" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#616161" text-anchor="start" opacity="1">Recorda'm en aquest dispositiu</text>
+<text x="944" y="509" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#3F3F3F" text-anchor="end" opacity="1">Has oblidat la contrasenya?</text>
+<rect x="496" y="552" width="448" height="56" rx="28" fill="#E8E8E8" stroke="#9E9E9E" stroke-width="1"/>
+<text x="720" y="587" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#3F3F3F" text-anchor="middle" opacity="1">Entrar</text>
+<text x="720" y="648" font-family="Inter, Roboto, Arial, sans-serif" font-size="10" font-weight="400" fill="#8A8A8A" text-anchor="middle" opacity="1">Rol: recepció · administració · direcció</text>
+<line x1="496" y1="680" x2="944" y2="680" stroke="#9E9E9E" stroke-width="1"/>
+<text x="496" y="712" font-family="Inter, Roboto, Arial, sans-serif" font-size="10" font-weight="400" fill="#8A8A8A" text-anchor="middle" opacity="1">06/05 · WCAG 2.2 AA · 4,5:1</text>
+<text x="944" y="712" font-family="Inter, Roboto, Arial, sans-serif" font-size="10" font-weight="400" fill="#8A8A8A" text-anchor="end" opacity="1">Ajuda ?</text>
+</svg>
