@@ -8,7 +8,7 @@ Projecte del mòdul **M0488 · Desenvolupament d'interfícies · 2n DAM · Curs 
 
 - [x] **Setmana 09** — Planificació, usabilitat, accessibilitat, briefing, personas, mapa de navegació i esbossos.
 - [x] **Setmana 10** — Wireframes, guia d'estil i design tokens.
-- [ ] **Setmana 11** — Mockups, prototip navegable i prova d'usabilitat.
+- [x] **Setmana 11** — Mockups, prototip navegable i prova d'usabilitat.
 - [ ] **Setmanes 12-20** — Front-end i components (Angular, TypeScript i Tailwind CSS).
 - [ ] **Setmanes 21-23** — Informes, ajuda contextual i documentació.
 - [ ] **Setmanes 24-27** — Proves, rendiment i seguretat.
@@ -44,6 +44,9 @@ gym/
 - [Guia d'estil](docs/disseny/05-guia-estil.md)
 - [Wireframes](docs/disseny/wireframes/README.md)
 - [Design tokens](docs/disseny/tokens.json)
+- [Mockups d'Inici i Calendari](docs/disseny/mockups/README.md) (setmana 11)
+- [Prototip navegable «Reservar una classe»](docs/disseny/prototip/README.md) · [Obre el pas 1](docs/disseny/prototip/index.html) (setmana 11)
+- [Prova d'usabilitat i SUS](docs/disseny/04-prova.md) (setmana 11)
 
 ## Comprovacions
 
@@ -55,4 +58,4 @@ npm test          # contrast WCAG 2.2 AA i validesa dels tokens
 ## Enllaços
 
 - Repositori: <https://github.com/mniokok/gym>
-- Prototip de Figma: **pendent de publicar**; mentrestant, els wireframes editables són a `docs/disseny/wireframes/`.
+- Prototip de Figma: **pendent de publicar**; mentrestant, els wireframes editables són a `docs/disseny/wireframes/`, els mockups a `docs/disseny/mockups/` i el prototip navegable a `docs/disseny/prototip/`.

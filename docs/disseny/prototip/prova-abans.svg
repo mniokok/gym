@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800" role="img" aria-label="Calendari de GymFlow amb missatge de classe plena abans de la prova">
+<defs><style>text{font-family:Inter, Roboto, system-ui, sans-serif;}</style></defs>
+<rect x="0" y="0" width="360" height="800" rx="0" fill="#FAFAF7" stroke="none" stroke-width="1" opacity="1"/>
+<text x="16" y="24" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="700" fill="#4A4A48" text-anchor="start">9:41</text>
+<text x="344" y="24" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="400" fill="#6A6A68" text-anchor="end">LTE  ▮▮▮</text>
+<text x="40" y="74" font-family="Inter, Roboto, system-ui, sans-serif" font-size="28" font-weight="700" fill="#1C1B1F" text-anchor="start">Reserves</text>
+<text x="40" y="94" font-family="Inter, Roboto, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5C5C5A" text-anchor="start">Tria una classe i reserva plaça</text>
+<circle cx="336" cy="68" r="14" fill="#FFFFFF" stroke="#74777F" stroke-width="1"/>
+<text x="336" y="73" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="700" fill="#0B6E4F" text-anchor="middle">?</text>
+<text x="28" y="126" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="500" fill="#6E6E6C" text-anchor="middle">dl</text>
+<text x="28" y="150" font-family="Inter, Roboto, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1C1B1F" text-anchor="middle">16</text>
+<rect x="54" y="108" width="36" height="54" rx="10" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="1"/>
+<text x="72" y="126" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="600" fill="#FFFFFF" text-anchor="middle">dt</text>
+<text x="72" y="150" font-family="Inter, Roboto, system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">17</text>
+<text x="116" y="126" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="500" fill="#6E6E6C" text-anchor="middle">dc</text>
+<text x="116" y="150" font-family="Inter, Roboto, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1C1B1F" text-anchor="middle">18</text>
+<text x="160" y="126" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="500" fill="#6E6E6C" text-anchor="middle">dj</text>
+<text x="160" y="150" font-family="Inter, Roboto, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1C1B1F" text-anchor="middle">19</text>
+<text x="204" y="126" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="500" fill="#6E6E6C" text-anchor="middle">dv</text>
+<text x="204" y="150" font-family="Inter, Roboto, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1C1B1F" text-anchor="middle">20</text>
+<text x="248" y="126" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="500" fill="#6E6E6C" text-anchor="middle">ds</text>
+<text x="248" y="150" font-family="Inter, Roboto, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1C1B1F" text-anchor="middle">21</text>
+<text x="292" y="126" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="500" fill="#6E6E6C" text-anchor="middle">dg</text>
+<text x="292" y="150" font-family="Inter, Roboto, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1C1B1F" text-anchor="middle">22</text>
+<text x="16" y="186" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="700" fill="#5C5C5A" text-anchor="start">Filtres</text>
+<rect x="16" y="196" width="72" height="32" rx="16" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="1"/>
+<text x="52.0" y="217" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Totes</text>
+<rect x="96" y="196" width="72" height="32" rx="16" fill="#FFFFFF" stroke="#74777F" stroke-width="1" opacity="1"/>
+<text x="132.0" y="217" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="500" fill="#1C1B1F" text-anchor="middle">Sala 1</text>
+<rect x="176" y="196" width="72" height="32" rx="16" fill="#FFFFFF" stroke="#74777F" stroke-width="1" opacity="1"/>
+<text x="212.0" y="217" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="500" fill="#1C1B1F" text-anchor="middle">Sala 2</text>
+<rect x="256" y="196" width="60" height="32" rx="16" fill="#FFFFFF" stroke="#74777F" stroke-width="1" opacity="1"/>
+<text x="286.0" y="217" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="500" fill="#1C1B1F" text-anchor="middle">Matí</text>
+<text x="16" y="256" font-family="Inter, Roboto, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1C1B1F" text-anchor="start">Classes disponibles</text>
+<text x="344" y="256" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="500" fill="#5C5C5A" text-anchor="end">Dimarts 17</text>
+<rect x="16" y="270" width="328" height="112" rx="12" fill="#FFFFFF" stroke="#74777F" stroke-width="1" opacity="1"/>
+<text x="32" y="300" font-family="Inter, Roboto, system-ui, sans-serif" font-size="18" font-weight="700" fill="#1C1B1F" text-anchor="start">18:00</text>
+<text x="96" y="296" font-family="Inter, Roboto, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1C1B1F" text-anchor="start">Ioga</text>
+<text x="96" y="314" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="400" fill="#5C5C5A" text-anchor="start">Sala 1 · Pau G. · 60 min</text>
+<rect x="32" y="330" width="96" height="28" rx="14" fill="#E7F3EE" stroke="none" stroke-width="1" opacity="1"/>
+<text x="80" y="348" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="700" fill="#0B6E4F" text-anchor="middle">5 places lliures</text>
+<rect x="220" y="330" width="108" height="40" rx="10" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="1"/>
+<text x="274" y="355" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Reserva</text>
+<rect x="16" y="392" width="328" height="128" rx="12" fill="#FFFFFF" stroke="#E3B9B5" stroke-width="1.5" opacity="1"/>
+<text x="32" y="422" font-family="Inter, Roboto, system-ui, sans-serif" font-size="18" font-weight="700" fill="#1C1B1F" text-anchor="start">19:00</text>
+<text x="96" y="418" font-family="Inter, Roboto, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1C1B1F" text-anchor="start">Spinning</text>
+<text x="96" y="436" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="400" fill="#5C5C5A" text-anchor="start">Sala 2 · Mireia R. · 45 min</text>
+<rect x="32" y="448" width="72" height="28" rx="14" fill="#FDECEA" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M52 458 L61 474 H43 Z" fill="#B3261E" opacity="0.15" stroke="#B3261E" stroke-width="1.2"/><line x1="52" y1="464" x2="52" y2="468" stroke="#B3261E" stroke-width="1.6"/><circle cx="52" cy="471" r="0.8" fill="#B3261E"/>
+<text x="68" y="466" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="700" fill="#B3261E" text-anchor="middle">Ple</text>
+<rect x="204" y="448" width="124" height="40" rx="10" fill="#B3261E" stroke="none" stroke-width="1" opacity="1"/>
+<text x="266" y="473" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Llista d'espera</text>
+<text x="32" y="506" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="400" fill="#6E6E6C" text-anchor="start">No hi ha places disponibles.</text>
+<rect x="16" y="530" width="328" height="112" rx="12" fill="#FFFFFF" stroke="#74777F" stroke-width="1" opacity="1"/>
+<text x="32" y="560" font-family="Inter, Roboto, system-ui, sans-serif" font-size="18" font-weight="700" fill="#1C1B1F" text-anchor="start">20:00</text>
+<text x="96" y="556" font-family="Inter, Roboto, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1C1B1F" text-anchor="start">CrossFit</text>
+<text x="96" y="574" font-family="Inter, Roboto, system-ui, sans-serif" font-size="10" font-weight="400" fill="#5C5C5A" text-anchor="start">Sala 3 · Marc T. · 50 min</text>
+<rect x="32" y="590" width="96" height="28" rx="14" fill="#FFF1EB" stroke="none" stroke-width="1" opacity="1"/>
+<text x="80" y="608" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="700" fill="#A34D1F" text-anchor="middle">3 places lliures</text>
+<rect x="220" y="586" width="108" height="40" rx="10" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="1"/>
+<text x="274" y="611" font-family="Inter, Roboto, system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Reserva</text>
+<text x="16" y="660" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="400" fill="#6E6E6C" text-anchor="start">* Si la classe és plena, pots apuntar-te a la llista d'espera.</text>
+<line x1="0" y1="736" x2="360" y2="736" stroke="#D8D8D4" stroke-width="1"/>
+<rect x="0" y="736" width="360" height="64" rx="0" fill="#FAFAF7" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M36 751 L45 758 L45 769 L38 769 L38 763 L34 763 L34 769 L27 769 L27 758 Z" fill="none" stroke="#6E6E6C" stroke-width="1.2"/>
+<text x="36" y="790" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="400" fill="#6E6E6C" text-anchor="middle">Inici</text>
+<rect x="96" y="748" width="24" height="24" rx="4" fill="#FAFAF7" stroke="#0B6E4F" stroke-width="1.5" opacity="1"/>
+<line x1="102" y1="751" x2="102" y2="755" stroke="#0B6E4F" stroke-width="1.5"/>
+<line x1="114" y1="751" x2="114" y2="755" stroke="#0B6E4F" stroke-width="1.5"/>
+<line x1="99" y1="758" x2="117" y2="758" stroke="#0B6E4F" stroke-width="1.2"/>
+<text x="108" y="790" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="700" fill="#0B6E4F" text-anchor="middle">Reserves</text>
+<rect x="98" y="786" width="20" height="3" rx="2" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M173 754 h14 M173 760 h14 M173 766 h8" fill="none" stroke="#6E6E6C" stroke-width="1.5"/>
+<text x="180" y="790" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="400" fill="#6E6E6C" text-anchor="middle">Rutina</text>
+<path d="M245 767 V759 M252 767 V754 M259 767 V757" fill="none" stroke="#6E6E6C" stroke-width="1.8"/>
+<text x="252" y="790" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="400" fill="#6E6E6C" text-anchor="middle">Progrés</text>
+<circle cx="324" cy="757" r="4" fill="none" stroke="#6E6E6C" stroke-width="1.5"/>
+<path d="M317 769 c0-4 3-6 7-6 s7 2 7 6" fill="none" stroke="#6E6E6C" stroke-width="1.5"/>
+<text x="324" y="790" font-family="Inter, Roboto, system-ui, sans-serif" font-size="9" font-weight="400" fill="#6E6E6C" text-anchor="middle">Perfil</text>
+</svg>

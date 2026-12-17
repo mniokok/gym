@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GymFlow · Prototip: reservar una classe</title>
+  <style>
+    :root {
+      --primary: #0B6E4F;
+      --surface: #FAFAF7;
+      --on-surface: #1C1B1F;
+      --outline: #74777F;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--surface);
+      color: var(--on-surface);
+      font-family: Inter, Roboto, system-ui, sans-serif;
+    }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    p.intro { margin: 0 0 24px; color: #5C5C5A; }
+    ol.steps {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    li.step {
+      background: #FFFFFF;
+      border: 1px solid var(--outline);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    h2 { font-size: 16px; margin: 0 0 8px; }
+    a.screen {
+      display: block;
+      border: 2px solid transparent;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    a.screen:hover, a.screen:focus-visible { border-color: var(--primary); outline: none; }
+    a.screen img { display: block; width: 100%; height: auto; }
+    code { font-size: 12px; color: #5C5C5A; }
+    footer { margin-top: 24px; font-size: 12px; color: #5C5C5A; }
+  </style>
+</head>
+<body>
+  <h1>GymFlow · Flux «Reservar una classe»</h1>
+  <p class="intro">Fes clic a qualsevol pantalla per avançar. Els enllaços també estan dins dels SVG (<code>01-inici.svg</code> → <code>02-calendari.svg</code> → <code>03-confirmacio.svg</code> → <code>04-reserva-feta.svg</code>).</p>
+
+  <ol class="steps">
+    <li class="step">
+      <h2>1 · Inici</h2>
+      <a class="screen" href="01-inici.svg"><img src="01-inici.png" alt="Pas 1: pantalla d'inici del soci"></a>
+      <p>Prem <strong>Reservar classe</strong> o <strong>Veure calendari</strong>.</p>
+    </li>
+    <li class="step">
+      <h2>2 · Calendari</h2>
+      <a class="screen" href="02-calendari.svg"><img src="02-calendari.png" alt="Pas 2: calendari de reserves"></a>
+      <p>Prem <strong>Reserva</strong> a la targeta d'Ioga. L'Spinning mostra «Classe plena · llista d'espera».</p>
+    </li>
+    <li class="step">
+      <h2>3 · Confirmació</h2>
+      <a class="screen" href="03-confirmacio.svg"><img src="03-confirmacio.png" alt="Pas 3: diàleg de confirmació"></a>
+      <p>Llegeix el diàleg i prem <strong>Confirma reserva</strong> (o <strong>Cancel·la</strong>).</p>
+    </li>
+    <li class="step">
+      <h2>4 · Reserva feta</h2>
+      <a class="screen" href="04-reserva-feta.svg"><img src="04-reserva-feta.png" alt="Pas 4: confirmació Reserva feta"></a>
+      <p>Missatge «Reserva feta: Ioga, dimarts 18:00» amb opció d'anul·lar.</p>
+    </li>
+  </ol>
+
+  <footer>Disseny i documentació en català · Setmana 11 · Vegeu <a href="README.md">README del prototip</a> i <a href="../04-prova.md">prova d'usabilitat</a>.</footer>
+</body>
+</html>
