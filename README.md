@@ -7,7 +7,7 @@ Plataforma digital del Club Esportiu Turó per gestionar socis, quotes, classes 
 Projecte del mòdul **M0488 · Desenvolupament d'interfícies · 2n DAM · Curs 2026-2027**.
 
 - [x] **Setmana 09** — Planificació, usabilitat, accessibilitat, briefing, personas, mapa de navegació i esbossos.
-- [ ] **Setmana 10** — Wireframes, guia d'estil i design tokens.
+- [x] **Setmana 10** — Wireframes, guia d'estil i design tokens.
 - [ ] **Setmana 11** — Mockups, prototip navegable i prova d'usabilitat.
 - [ ] **Setmanes 12-20** — Front-end i components (Angular, TypeScript i Tailwind CSS).
 - [ ] **Setmanes 21-23** — Informes, ajuda contextual i documentació.
@@ -41,8 +41,18 @@ gym/
 - [Mapa de navegació](docs/disseny/03-mapa-navegacio.md)
 - [Esbossos de la setmana 09](docs/disseny/esbossos/README.md)
 - [Revisió creuada](docs/disseny/04-revisio-creuada.md)
+- [Guia d'estil](docs/disseny/05-guia-estil.md)
+- [Wireframes](docs/disseny/wireframes/README.md)
+- [Design tokens](docs/disseny/tokens.json)
+
+## Comprovacions
+
+```bash
+npm install       # a l'arrel del repositori
+npm test          # contrast WCAG 2.2 AA i validesa dels tokens
+```
 
 ## Enllaços
 
-- Repositori: <https://github.com/karatepau/gym>
-- Prototip de Figma: **pendent** (es publicarà a la setmana 10)
+- Repositori: <https://github.com/mniokok/gym>
+- Prototip de Figma: **pendent de publicar**; mentrestant, els wireframes editables són a `docs/disseny/wireframes/`.

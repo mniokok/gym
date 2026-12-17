@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="56" viewBox="0 0 220 56" role="img" aria-labelledby="titol">
+  <title id="titol">GymFlow</title>
+  <g fill="none" stroke="#0B6E4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="20" y1="28" x2="56" y2="28"/>
+    <rect x="10" y="18" width="8" height="20" rx="2" fill="#0B6E4F"/>
+    <rect x="58" y="18" width="8" height="20" rx="2" fill="#0B6E4F"/>
+    <path d="M36 12c8 0 14 7 14 16s-6 16-14 16"/>
+  </g>
+  <text x="76" y="36" font-family="Inter, Roboto, Arial, sans-serif" font-size="28" font-weight="700" fill="#0B6E4F">Gym<tspan fill="#FF7A3D">Flow</tspan></text>
+</svg>
